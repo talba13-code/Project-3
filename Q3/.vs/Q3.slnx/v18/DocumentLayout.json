@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\52049\\source\\repos\\Project-3\\Q3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B785D06-5D51-4ACE-9D14-8878BE7ACFFC}|Q3\\Q3.vcxproj|C:\\Users\\52049\\source\\repos\\Project-3\\Q3\\Q3\\Q3.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5B785D06-5D51-4ACE-9D14-8878BE7ACFFC}|Q3\\Q3.vcxproj|solutionrelative:Q3\\Q3.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Q3.c",
+              "DocumentMoniker": "C:\\Users\\52049\\source\\repos\\Project-3\\Q3\\Q3\\Q3.c",
+              "RelativeDocumentMoniker": "Q3\\Q3.c",
+              "ToolTip": "C:\\Users\\52049\\source\\repos\\Project-3\\Q3\\Q3\\Q3.c",
+              "RelativeToolTip": "Q3\\Q3.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-13T18:23:49.049Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

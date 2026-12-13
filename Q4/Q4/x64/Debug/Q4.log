@@ -1,0 +1,5 @@
+﻿  Q4.c
+C:\Users\52049\source\repos\Project-3\Q4\Q4\Q4.c(21,2): warning C4098: 'drawHead': 'void' function returning a value
+C:\Users\52049\source\repos\Project-3\Q4\Q4\Q4.c(27,2): warning C4098: 'drawNeck': 'void' function returning a value
+C:\Users\52049\source\repos\Project-3\Q4\Q4\Q4.c(40,2): warning C4098: 'drawLegs': 'void' function returning a value
+  Q4.vcxproj -> C:\Users\52049\source\repos\Project-3\Q4\x64\Debug\Q4.exe

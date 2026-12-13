@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\52049\\source\\repos\\Project-3\\Q4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68436EFF-0D84-4D9C-A81D-EA8C3C223D61}|Q4\\Q4.vcxproj|C:\\Users\\52049\\source\\repos\\Project-3\\Q4\\Q4\\Q4.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{68436EFF-0D84-4D9C-A81D-EA8C3C223D61}|Q4\\Q4.vcxproj|solutionrelative:Q4\\Q4.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Q4.c",
+              "DocumentMoniker": "C:\\Users\\52049\\source\\repos\\Project-3\\Q4\\Q4\\Q4.c",
+              "RelativeDocumentMoniker": "Q4\\Q4.c",
+              "ToolTip": "C:\\Users\\52049\\source\\repos\\Project-3\\Q4\\Q4\\Q4.c",
+              "RelativeToolTip": "Q4\\Q4.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-13T19:58:31.948Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
