@@ -4,7 +4,7 @@
  Assignment : 3       Question: 1
  Title : removing digit from number
  Students : Tal Bargil (ID 325761401)
- Submitted : 4/11/2026
+ Submitted : 17/12/2026
  Environment : Visual Studio Community 2026, language C
  AI tools : none
  Description : we get a number and a digit from the user 10 different times.

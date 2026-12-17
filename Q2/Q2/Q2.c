@@ -4,7 +4,7 @@
  Assignment : 3    Question: 2 
  Title : sum of specific amount of recived numbers
  Students : Tal Bargil (ID 325761401)
- Submitted : 4/11/2026
+ Submitted : 17/12/2026
  Environment : Visual Studio Community 2026, language C
  AI tools : none
  Description : we get a pair of number and make sure they're not both '-1'(in hice case we end the program)

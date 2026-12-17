@@ -4,9 +4,10 @@
  Assignment :  3     Question: 5
  Title : check if a valid number has odd or even amount of digits
  Students : Tal Bargil (ID 325761401)
- Submitted : 4/11/2026
+ Submitted : 17/12/2026
  Environment : Visual Studio Community 2026, language C
- AI tools : none
+ AI tools : when trying to enter a latter insted of a number on the first run i got the 
+ expected result but the second run was skipped so i checked with gemini how to fix this issue
  Description : there are two runs of the same fnuction
  we get a number from the user, make sure it's a valid number (positive and not a char) 
  then use a function to calculate how many digits does the number has 

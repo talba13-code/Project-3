@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\52049\\source\\repos\\Project-3\\Q6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{495C323C-D2B4-4C29-B6BF-F21885D9D949}|Q6\\Q6.vcxproj|C:\\Users\\52049\\source\\repos\\Project-3\\Q6\\Q6\\Q6.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{495C323C-D2B4-4C29-B6BF-F21885D9D949}|Q6\\Q6.vcxproj|solutionrelative:Q6\\Q6.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Q6.c",
+              "DocumentMoniker": "C:\\Users\\52049\\source\\repos\\Project-3\\Q6\\Q6\\Q6.c",
+              "RelativeDocumentMoniker": "Q6\\Q6.c",
+              "ToolTip": "C:\\Users\\52049\\source\\repos\\Project-3\\Q6\\Q6\\Q6.c",
+              "RelativeToolTip": "Q6\\Q6.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-13T22:14:58.687Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

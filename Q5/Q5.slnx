@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Q5/Q5.vcxproj" />
+  <Project Path="Q5/Q5.vcxproj" Id="32f07948-e89a-44a1-a33e-ccd4bd4133d4" />
 </Solution>

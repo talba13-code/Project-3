@@ -4,7 +4,7 @@
  Assignment :  3     Question: 3
  Title : creating a triangle that changes it looks for how big it is
  Students : Tal Bargil (ID 325761401)
- Submitted : 4/11/2026
+ Submitted : 17/12/2026
  Environment : Visual Studio Community 2026, language C
  AI tools : none
  Description : we ask from the user how many lines does he want for a triangle to have 
